@@ -5,7 +5,7 @@
   If Fastrr cannot load, it falls back to Shopify's normal checkout so no order is lost.
 */
 (function () {
-  var SELLER_DOMAIN = 'urban-essentials-jcqspwgr.myshopify.com';
+  var SELLER_DOMAIN = 'urbanessentials.life';
 
   function ensureSellerDomain() {
     var el = document.getElementById('sellerDomain');
