@@ -1,11 +1,21 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "hero": {
       "type": "ue-boutique-hero",
       "settings": {
-        "show_text": false,
+        "card_eyebrow": "Welcome to Urban Essentials",
         "card_title": "Made for",
         "card_title_accent": "everyday living",
+        "show_text": false,
         "show_trust": false,
         "eyebrow": "Urban Essentials India · urbanessentials.life",
         "heading_1": "Urban Essentials –",
@@ -203,6 +213,7 @@
         "heading": "Explore by",
         "heading_accent": "Collection",
         "link_label": "See all →",
+        "link": "",
         "background": "#f4f0e8"
       }
     },
@@ -221,30 +232,31 @@
             "product": "ribbed-ombre-tumbler-with-handle-pink"
           }
         },
-        "pick-3": {
+        "product_RaEkM7": {
           "type": "product",
           "settings": {
-            "product": "chrome-ombre-tumbler-with-handle-and-straw-black"
+            "product": "urban-essentials-strawberry-bow-insulated-water-bottle-with-straw-lid-pink"
           }
         },
-        "pick-4": {
+        "product_r8wxX4": {
           "type": "product",
           "settings": {
-            "product": "chrome-ombre-tumbler-with-handle-and-straw-pink"
+            "product": "urban-essentials-cherry-stripe-insulated-water-bottle-with-handle-lid-sky-blue"
           }
         }
       },
       "block_order": [
         "pick-1",
         "pick-2",
-        "pick-3",
-        "pick-4"
+        "product_RaEkM7",
+        "product_r8wxX4"
       ],
       "settings": {
         "eyebrow": "Loved by our customers",
         "heading": "Our",
         "heading_accent": "Top Sellers",
         "link_label": "Shop all →",
+        "link": "",
         "limit": 4,
         "columns_desktop": 4,
         "quick_add": "standard",
@@ -261,8 +273,10 @@
             "amount": "₹999",
             "min_price": 0,
             "max_price": 999,
-            "color": "#F7F2E8",
-            "note": "Everyday picks"
+            "collection": "",
+            "note": "Everyday picks",
+            "emoji": "",
+            "color": "#f7f2e8"
           }
         },
         "budget-2": {
@@ -272,8 +286,10 @@
             "amount": "₹1,499",
             "min_price": 0,
             "max_price": 1499,
-            "color": "#EFE6D4",
-            "note": "Most loved"
+            "collection": "",
+            "note": "Most loved",
+            "emoji": "",
+            "color": "#efe6d4"
           }
         },
         "budget-3": {
@@ -283,8 +299,10 @@
             "amount": "₹1,999",
             "min_price": 0,
             "max_price": 1999,
-            "color": "#E6D7BC",
-            "note": "Premium picks"
+            "collection": "",
+            "note": "Premium picks",
+            "emoji": "",
+            "color": "#e6d7bc"
           }
         },
         "budget-all": {
@@ -294,8 +312,10 @@
             "amount": "Shop all",
             "min_price": 0,
             "max_price": 0,
-            "color": "#D4B47E",
-            "note": "Across India"
+            "collection": "",
+            "note": "Across India",
+            "emoji": "",
+            "color": "#d4b47e"
           }
         }
       },
@@ -309,26 +329,25 @@
         "heading": "Shop by",
         "heading_accent": "Budget",
         "subheading": "Tap a budget and we'll show you everything that fits.",
-        "background": "#14110F"
+        "background": "#14110f"
       }
     },
     "featured_gifts": {
       "type": "featured-collection",
       "settings": {
+        "collection": "all",
+        "products_to_show": 12,
         "title": "Featured <em>Products</em>",
         "heading_size": "h1",
         "description": "",
         "show_description": false,
         "description_style": "body",
-        "collection": "all",
-        "products_to_show": 12,
         "columns_desktop": 4,
-        "color_scheme": "scheme-1",
+        "enable_desktop_slider": false,
         "full_width": false,
         "show_view_all": true,
         "view_all_style": "solid",
-        "enable_desktop_slider": false,
-        "swipe_on_mobile": false,
+        "color_scheme": "scheme-1",
         "image_ratio": "square",
         "image_shape": "default",
         "show_secondary_image": true,
@@ -336,6 +355,7 @@
         "show_rating": false,
         "quick_add": "standard",
         "columns_mobile": "2",
+        "swipe_on_mobile": false,
         "padding_top": 48,
         "padding_bottom": 48
       }
@@ -343,12 +363,24 @@
     "why_us": {
       "type": "ue-why-us",
       "blocks": {
+        "reason-3": {
+          "type": "reason",
+          "settings": {
+            "icon": "truck",
+            "title": "Free delivery",
+            "text": "On every order across India",
+            "emoji": "",
+            "color": ""
+          }
+        },
         "reason-1": {
           "type": "reason",
           "settings": {
             "icon": "check",
             "title": "Original design",
-            "text": "Food-grade steel & borosilicate"
+            "text": "Food-grade steel & borosilicate",
+            "emoji": "",
+            "color": ""
           }
         },
         "reason-2": {
@@ -356,15 +388,9 @@
           "settings": {
             "icon": "clock",
             "title": "Fast dispatch",
-            "text": "Ships within 24 business hours"
-          }
-        },
-        "reason-3": {
-          "type": "reason",
-          "settings": {
-            "icon": "truck",
-            "title": "Free delivery",
-            "text": "On every order across India"
+            "text": "Ships within 24 business hours",
+            "emoji": "",
+            "color": ""
           }
         },
         "reason-4": {
@@ -372,7 +398,9 @@
           "settings": {
             "icon": "shield",
             "title": "Verified safe checkout",
-            "text": "UPI, Cards & Netbanking via Fastrr"
+            "text": "UPI, Cards & Netbanking via Fastrr",
+            "emoji": "",
+            "color": ""
           }
         }
       },
