@@ -226,10 +226,10 @@
             "product": "ribbed-ombre-tumbler-with-handle-and-straw-lime-green"
           }
         },
-        "pick-2": {
+        "product_cfMLj8": {
           "type": "product",
           "settings": {
-            "product": "ribbed-ombre-tumbler-with-handle-pink"
+            "product": "chrome-ombre-tumbler-with-handle-and-straw-green"
           }
         },
         "product_RaEkM7": {
@@ -247,7 +247,7 @@
       },
       "block_order": [
         "pick-1",
-        "pick-2",
+        "product_cfMLj8",
         "product_RaEkM7",
         "product_r8wxX4"
       ],
