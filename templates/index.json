@@ -220,18 +220,6 @@
     "top_sellers": {
       "type": "ue-top-sellers",
       "blocks": {
-        "pick-1": {
-          "type": "product",
-          "settings": {
-            "product": "ribbed-ombre-tumbler-with-handle-and-straw-lime-green"
-          }
-        },
-        "product_cfMLj8": {
-          "type": "product",
-          "settings": {
-            "product": "chrome-ombre-tumbler-with-handle-and-straw-green"
-          }
-        },
         "product_RaEkM7": {
           "type": "product",
           "settings": {
@@ -243,13 +231,39 @@
           "settings": {
             "product": "urban-essentials-cherry-stripe-insulated-water-bottle-with-handle-lid-sky-blue"
           }
+        },
+        "product_HTULzh": {
+          "type": "product",
+          "settings": {
+            "product": "iron-flask-wide-mouth-stainless-steel-water-bottle-1l-mint-to-blue-ombre-includes-3-leak-proof-lids"
+          }
+        },
+        "product_dR69Na": {
+          "type": "product",
+          "settings": {
+            "product": "1-litre-insulated-stainless-steel-sport-water-bottle-with-faux-leather-crossbody-carrier-sleeve-leakproof-chug-lid-cream-peach"
+          }
+        },
+        "pick-1": {
+          "type": "product",
+          "settings": {
+            "product": "ribbed-ombre-tumbler-with-handle-and-straw-lime-green"
+          }
+        },
+        "product_cfMLj8": {
+          "type": "product",
+          "settings": {
+            "product": "chrome-ombre-tumbler-with-handle-and-straw-green"
+          }
         }
       },
       "block_order": [
-        "pick-1",
-        "product_cfMLj8",
         "product_RaEkM7",
-        "product_r8wxX4"
+        "product_r8wxX4",
+        "product_HTULzh",
+        "product_dR69Na",
+        "pick-1",
+        "product_cfMLj8"
       ],
       "settings": {
         "eyebrow": "Loved by our customers",
