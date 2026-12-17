@@ -142,18 +142,11 @@
             "title": "Zest Water Bottle"
           }
         },
-        "cat-09": {
+        "collection_QmzJ7V": {
           "type": "collection",
           "settings": {
-            "collection": "couple-mug",
-            "title": "Couple Mug"
-          }
-        },
-        "cat-10": {
-          "type": "collection",
-          "settings": {
-            "collection": "heritage-flask",
-            "title": "Heritage Flask"
+            "collection": "insulated-bottles",
+            "title": ""
           }
         },
         "cat-11": {
@@ -177,11 +170,11 @@
             "title": "Clear Water Bottle"
           }
         },
-        "collection_QmzJ7V": {
+        "cat-10": {
           "type": "collection",
           "settings": {
-            "collection": "insulated-bottles",
-            "title": ""
+            "collection": "heritage-flask",
+            "title": "Heritage Flask"
           }
         },
         "cat-15": {
@@ -197,6 +190,13 @@
             "collection": "table-lamp",
             "title": "Table Lamp"
           }
+        },
+        "cat-09": {
+          "type": "collection",
+          "settings": {
+            "collection": "couple-mug",
+            "title": "Couple Mug"
+          }
         }
       },
       "block_order": [
@@ -208,14 +208,14 @@
         "cat-06",
         "cat-07",
         "cat-08",
-        "cat-09",
-        "cat-10",
+        "collection_QmzJ7V",
         "cat-11",
         "cat-12",
         "cat-13",
-        "collection_QmzJ7V",
+        "cat-10",
         "cat-15",
-        "cat-14"
+        "cat-14",
+        "cat-09"
       ],
       "settings": {
         "heading": "Explore by",
