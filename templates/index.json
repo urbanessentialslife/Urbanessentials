@@ -173,7 +173,7 @@
         "cat-10": {
           "type": "collection",
           "settings": {
-            "collection": "heritage-flask",
+            "collection": "",
             "title": "Heritage Flask"
           }
         },
