@@ -86,6 +86,13 @@
     "categories": {
       "type": "ue-category-tiles",
       "blocks": {
+        "collection_yCanD7": {
+          "type": "collection",
+          "settings": {
+            "collection": "iron-flask-bottles",
+            "title": ""
+          }
+        },
         "cat-01": {
           "type": "collection",
           "settings": {
@@ -98,13 +105,6 @@
           "settings": {
             "collection": "stanley-travel-mug",
             "title": "Stanley Travel Mug"
-          }
-        },
-        "cat-03": {
-          "type": "collection",
-          "settings": {
-            "collection": "crockery",
-            "title": "Crockery"
           }
         },
         "cat-04": {
@@ -193,9 +193,9 @@
         }
       },
       "block_order": [
+        "collection_yCanD7",
         "cat-01",
         "cat-02",
-        "cat-03",
         "cat-04",
         "cat-05",
         "cat-06",
