@@ -170,13 +170,6 @@
             "title": "Clear Water Bottle"
           }
         },
-        "cat-10": {
-          "type": "collection",
-          "settings": {
-            "collection": "",
-            "title": "Heritage Flask"
-          }
-        },
         "cat-15": {
           "type": "collection",
           "settings": {
@@ -212,7 +205,6 @@
         "cat-11",
         "cat-12",
         "cat-13",
-        "cat-10",
         "cat-15",
         "cat-14",
         "cat-09"
